@@ -1,0 +1,162 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #1a1a2e;
+  color: #e94560;
+  min-height: 100vh;
+}
+
+.app {
+  max-width: 500px;
+  margin: 0 auto;
+  padding: 15px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.game-title {
+  font-size: 1.5rem;
+  margin-bottom: 20px;
+  color: #e94560;
+}
+
+.game-main {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.game-status {
+  display: flex;
+  justify-content: space-around;
+  background-color: #16213e;
+  padding: 12px;
+  border-radius: 4px;
+  border: 2px solid #0f3460;
+}
+
+.status-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.status-label {
+  font-size: 0.6rem;
+  color: #533483;
+}
+
+.status-value {
+  font-size: 1rem;
+  color: #ffd460;
+  font-weight: bold;
+}
+
+.coin-pusher-container {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  background-color: #16213e;
+  padding: 10px;
+  border: 2px solid #0f3460;
+  border-radius: 4px;
+}
+
+.coin-pusher-canvas {
+  background-color: #0f3460;
+  border: 2px solid #533483;
+  border-radius: 4px;
+  width: 100%;
+}
+
+.controls {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+.insert-coin-btn {
+  padding: 12px 24px;
+  background-color: #e94560;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  font-size: 0.8rem;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.insert-coin-btn:disabled {
+  background-color: #533483;
+  cursor: not-allowed;
+}
+
+.game-controls {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  margin: 15px 0;
+  flex-wrap: wrap;
+}
+
+.control-btn {
+  padding: 8px 14px;
+  background-color: #533483;
+  color: #ffd460;
+  border: none;
+  border-radius: 4px;
+  font-size: 0.7rem;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.start-btn {
+  background-color: #4ecdc4;
+  color: white;
+}
+
+.pause-btn {
+  background-color: #ffd460;
+  color: white;
+}
+
+.resume-btn {
+  background-color: #06d6a0;
+  color: white;
+}
+
+.end-btn {
+  background-color: #e94560;
+  color: white;
+}
+
+.game-menu {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 15px;
+  padding: 12px;
+  background-color: #16213e;
+  border-radius: 4px;
+  border: 2px solid #0f3460;
+}
+
+.menu-btn {
+  padding: 8px 10px;
+  background-color: #0f3460;
+  color: #e94560;
+  border: 1px solid #533483;
+  border-radius: 4px;
+  font-size: 0.6rem;
+  font-weight: bold;
+  cursor: pointer;
+}

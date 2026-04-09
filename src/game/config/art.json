@@ -1,0 +1,84 @@
+{
+  "resolution": {
+    "base": {
+      "width": 320,
+      "height": 240
+    },
+    "display": {
+      "scale": 4,
+      "width": 1280,
+      "height": 960
+    }
+  },
+  "colorPalette": {
+    "primary": {
+      "magenta": "#FF0055",
+      "cyan": "#00FF99",
+      "yellow": "#FFFF00",
+      "background": "#000000"
+    },
+    "secondary": {
+      "white": "#FFFFFF",
+      "gray": "#888888",
+      "darkGray": "#444444"
+    },
+    "coins": {
+      "copper": "#B87333",
+      "silver": "#C0C0C0",
+      "gold": "#FFD700"
+    }
+  },
+  "scanline": {
+    "interval": 2,
+    "opacity": 0.3,
+    "curvature": 0.02
+  },
+  "glow": {
+    "colorSeparation": {
+      "red": 1,
+      "green": 0,
+      "blue": -1
+    },
+    "radius": {
+      "small": 1,
+      "medium": 2,
+      "large": 3
+    }
+  },
+  "font": {
+    "family": "Press Start 2P",
+    "sizes": {
+      "tiny": 8,
+      "small": 12,
+      "medium": 16,
+      "large": 24,
+      "huge": 32
+    }
+  },
+  "animation": {
+    "frameRate": 8,
+    "coinFlip": {
+      "frames": 8,
+      "duration": 500
+    },
+    "explosion": {
+      "frames": 12,
+      "duration": 800
+    }
+  },
+  "sprites": {
+    "coin": {
+      "width": 24,
+      "height": 24,
+      "frames": 8
+    },
+    "pusher": {
+      "width": 80,
+      "height": 40
+    },
+    "platform": {
+      "width": 280,
+      "height": 180
+    }
+  }
+}
